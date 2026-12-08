@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.pt
+*.pth
+*.ckpt
+*.nii
+*.nii.gz
+*.log
+data/
+results/
+checkpoints/
